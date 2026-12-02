@@ -1,0 +1,9 @@
+0000000000000000000000000000000000000000 891a6641ea4929c59e0dde23da76c5e4919f3c90 iampavant <thotapavan444@gmail.com> 1788273169 +0530	commit (initial): first commit
+891a6641ea4929c59e0dde23da76c5e4919f3c90 0000000000000000000000000000000000000000 iampavant <thotapavan444@gmail.com> 1788273176 +0530	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 891a6641ea4929c59e0dde23da76c5e4919f3c90 iampavant <thotapavan444@gmail.com> 1788273176 +0530	Branch: renamed refs/heads/master to refs/heads/main
+891a6641ea4929c59e0dde23da76c5e4919f3c90 5a7ffb71c8f2aee9cae532337fa21cd84459e476 iampavant <thotapavan444@gmail.com> 1788795691 +0530	commit: Add gunicorn
+5a7ffb71c8f2aee9cae532337fa21cd84459e476 bb8e6861cae8f33013df86752aac640ca6876f54 iampavant <thotapavan444@gmail.com> 1788796750 +0530	pull origin main --rebase (start): checkout bb8e6861cae8f33013df86752aac640ca6876f54
+bb8e6861cae8f33013df86752aac640ca6876f54 a43489d4927c28272e148c2e298f4a541cc13ca4 iampavant <thotapavan444@gmail.com> 1788796774 +0530	commit: added procate
+a43489d4927c28272e148c2e298f4a541cc13ca4 6570a9a8de49c6064ed444200c032822c3363871 iampavant <thotapavan444@gmail.com> 1788797114 +0530	commit: Resolved merge conflicts
+6570a9a8de49c6064ed444200c032822c3363871 e0b24273be8b5246b2ad558f7eb3067828b5ce87 iampavant <thotapavan444@gmail.com> 1793958185 +0530	commit: first commit
+e0b24273be8b5246b2ad558f7eb3067828b5ce87 0ad2b387dd1333bc0b9958ffc0af1528ca3e81a8 iampavant <thotapavan444@gmail.com> 1796219983 +0530	commit: first commit

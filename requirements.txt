@@ -1,0 +1,11 @@
+Flask
+Flask-SQLAlchemy
+Flask-Login
+Werkzeug
+scikit-learn
+numpy
+<<<<<<< HEAD
+gunicorn
+=======
+gunicorn
+>>>>>>> 5a7ffb7 (Add gunicorn)
